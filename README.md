@@ -20,10 +20,6 @@
 
 <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redis,vite,supabase,git,github&perline=12" alt="Tech stack"></a>
 
-<br><br>
-
-<img src="https://streak-stats.demolab.com/?user=sumitsc-sys&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub streak">
-
 </div>
 
 <br>
