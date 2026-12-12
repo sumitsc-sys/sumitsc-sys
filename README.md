@@ -1,41 +1,57 @@
-<h1 align="center">Hi, I'm Sumit Chauhan 👋</h1>
-<h3 align="center">Full Stack Developer | MERN Stack | Creative Direction</h3>
+<div align="center">
 
-<p align="center">
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" />
+<img src="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/main/banner.png" alt="Sumit Chauhan - Full Stack Developer and Creative Director at Kesmere" width="100%">
+
+<a href="https://github.com/sumitsc-sys">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=1000&color=2F81F7&center=true&vCenter=true&width=720&lines=I+build+MERN+apps+that+feel+fast;Real-time+with+Socket.io+%26+Redis;Brand+thinking+meets+clean+code;Open+to+Software+Developer+roles" alt="Typing animation">
+</a>
+
+<br>
+
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io">
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+
+</div>
+
+<br>
+
+## About me
+
+- B.Tech in Computer Science Engineering (2022-2026), J.C. Bose University of Science and Technology, YMCA
+- 1.5+ years of freelance work building and deploying MERN applications for clients
+- I enjoy real-time apps (Socket.io, Redis) and performance work: cut a dashboard's load time by 40% with MongoDB indexing
+- I lead creative direction at [Kesmere](https://agency-site-7gu.pages.dev/), a brand studio
+- Based in Faridabad, India. Open to full-time Software Developer roles (Delhi NCR or remote)
+
+## What I'm building
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>FitBattle</h3>
+      <p>An Instagram-style fitness battle app. Users challenge each other and compete.</p>
+      <p><sub>React · Vite · TypeScript · Supabase</sub></p>
+      <p><sub>Private repo. Happy to walk through it in an interview.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Kesmere</h3>
+      <p>A brand therapy studio I run: identity, strategy, event experiences and creative activations.</p>
+      <p><sub>Creative direction · Web design · Branding</sub></p>
+      <p><a href="https://agency-site-7gu.pages.dev/">Visit the live site</a></p>
+    </td>
+  </tr>
+</table>
+
+## Let's talk
+
+<p>
+  <a href="https://www.linkedin.com/in/sumit-chauhan-091154276/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:sumitsc3798@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://agency-site-7gu.pages.dev/"><img src="https://img.shields.io/badge/Kesmere-111111?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Kesmere"></a>
 </p>
-
----
-
-### About me
-- 🎓 B.Tech in Computer Science Engineering (2022-2026), J.C. Bose University of Science and Technology, YMCA
-- 💻 1.5+ years of freelance experience building and deploying MERN applications for clients
-- ⚡ I enjoy real-time apps (Socket.io, Redis) and performance work: cut a dashboard's load time by 40% with MongoDB indexing
-- 🎨 I lead creative direction at **Kesmere**, a brand studio
-- 📍 Faridabad, India. Open to full-time Software Developer roles (Delhi NCR or remote)
-
-### What I've built
-| Project | What it is | Stack |
-|---|---|---|
-| **CodeClash** | Real-time 1v1 competitive coding platform with matchmaking, code execution and live leaderboards | React, Node.js, MongoDB, Socket.io, Redis, Judge0 |
-| **TaskFlow** | Real-time Kanban tool for teams with comments and notifications | React, Node.js, MongoDB, Socket.io |
-| **ShopSphere** | Full-stack e-commerce platform with payments and a role-based admin dashboard | React, Node.js, Express, MongoDB, Razorpay/Stripe |
-| **[Kesmere](https://agency-site-7gu.pages.dev/)** | Brand studio website, creative direction and build | HTML, CSS, Cloudflare Pages |
-
-### Tech stack
-**Languages:** JavaScript (ES6+), TypeScript, Python, SQL, C++
-**Frontend:** React.js, Next.js, Redux, Tailwind CSS, HTML5, CSS3
-**Backend:** Node.js, Express.js, REST APIs, GraphQL, WebSockets, JWT
-**Databases:** MongoDB, PostgreSQL, MySQL, Redis
-**Tools:** Git/GitHub, Docker, AWS (S3, EC2), Vercel, Netlify
-
-### Let's connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sumit-chauhan-091154276/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sumitsc3798@gmail.com)
-[![Kesmere](https://img.shields.io/badge/Kesmere-Studio-black?style=for-the-badge&logo=cloudflarepages&logoColor=white)](https://agency-site-7gu.pages.dev/)
