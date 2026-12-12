@@ -64,6 +64,12 @@
   </tr>
 </table>
 
+## Contribution graph
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/main/contrib-fish.svg" alt="600 contributions in the last year, with a fish eating the cells" width="100%">
+</div>
+
 ## Let's talk
 
 <p>
