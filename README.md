@@ -48,6 +48,19 @@
       <p><sub>Private repo. Happy to walk through it in an interview.</sub></p>
     </td>
     <td width="50%" valign="top">
+      <h3>SpendGuard</h3>
+      <p>A spending-control system for big spenders. It acts like a parent: a fixed pocket-money limit, and every unnecessary expense gets a punishment.</p>
+      <p><sub>Budget limits · Spending discipline</sub></p>
+      <p><sub>Private repo. Happy to walk through it in an interview.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>CodeClash</h3>
+      <p>Two users code live, side by side, and the first to solve it wins. You can show your editor to the other person with no screen sharing, pair up on one task, or work as a team of four on a project.</p>
+      <p><sub>React · Node.js · MongoDB · Socket.io · Redis</sub></p>
+    </td>
+    <td width="50%" valign="top">
       <h3>Kesmere</h3>
       <p>A brand therapy studio I run: identity, strategy, event experiences and creative activations.</p>
       <p><sub>Creative direction · Web design · Branding</sub></p>
@@ -55,6 +68,14 @@
     </td>
   </tr>
 </table>
+
+## Contribution snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake.svg" width="100%">
+</picture>
 
 ## Let's talk
 
