@@ -8,6 +8,14 @@
 
 <br>
 
+<img src="https://profilekit.vercel.app/api/terminal?commands=whoami,cat+skills.txt,git+log+--oneline,npm+run+ship-it&prompt=%E2%9D%AF&color=2f81f7&width=640" alt="Terminal animation">
+
+<br>
+
+<img src="https://profilekit.vercel.app/api/now?coding=FitBattle&building=Kesmere+brand+studio" alt="Currently">
+
+<br>
+
 <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
 <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
 <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
@@ -55,3 +63,5 @@
   <a href="mailto:sumitsc3798@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://agency-site-7gu.pages.dev/"><img src="https://img.shields.io/badge/Kesmere-111111?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Kesmere"></a>
 </p>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=2F81F7&height=120&section=footer" width="100%" alt="">
