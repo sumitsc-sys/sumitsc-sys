@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:111111&height=170&section=header&text=Hello%2C+World&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" alt="">
+
 <img src="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/main/banner.png" alt="Sumit Chauhan - Full Stack Developer and Creative Director at Kesmere" width="100%">
 
 <a href="https://github.com/sumitsc-sys">
@@ -16,14 +18,11 @@
 
 <br>
 
-<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React">
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js">
-<img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express">
-<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="Socket.io">
-<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,redis,vite,supabase,git,github&perline=12" alt="Tech stack"></a>
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=sumitsc-sys&theme=github-dark-blue&hide_border=true&background=00000000" alt="GitHub streak">
 
 </div>
 
@@ -68,14 +67,6 @@
     </td>
   </tr>
 </table>
-
-## Contribution snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/sumitsc-sys/sumitsc-sys/output/github-snake.svg" width="100%">
-</picture>
 
 ## Let's talk
 
